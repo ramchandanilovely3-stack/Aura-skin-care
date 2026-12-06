@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Aura Skin Care</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--forest:#1f3a33;--paper:#f2f6f3;--rose:#c2456f;--ink:#26302d;--mut:#5e6b66;--line:#d8e2dc}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;background:var(--paper);color:var(--ink);line-height:1.6}
+h1,h2,.logo{font-family:"Cormorant Garamond",Georgia,serif;font-weight:700;line-height:1.05}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:3px solid var(--rose);outline-offset:2px}
+.wrap{max-width:1040px;margin:auto;padding:0 18px}
+header{border-bottom:1px solid var(--line)}
+header .wrap{display:flex;justify-content:space-between;align-items:center;height:62px}
+.logo{font-size:26px;color:var(--forest)}
+.btn{display:inline-block;background:var(--rose);color:#fff;font-weight:600;padding:13px 26px;border-radius:99px}
+.btn.sm{padding:9px 18px;font-size:14px}
+section{padding:52px 0}
+.hero{padding:36px 0 52px}
+.hero .wrap{display:grid;gap:30px}
+@media(min-width:860px){.hero .wrap{grid-template-columns:1fr 1fr;align-items:center;gap:56px}}
+h1{font-size:clamp(44px,10vw,72px);color:var(--forest)}
+.lead{margin:16px 0 26px;color:var(--mut);font-size:18px;max-width:28em}
+.ba{position:relative;aspect-ratio:4/5;border-radius:18px;overflow:hidden;user-select:none;-webkit-user-select:none;touch-action:pan-y;cursor:ew-resize}
+.layer{position:absolute;inset:0;background-size:cover;background-position:center}
+.after{background-image:url(after.jpg),radial-gradient(circle at 30% 24%,#fff1e8,transparent 55%),linear-gradient(135deg,#f1c9b3,#e7b49a)}
+.before{background-image:url(before.jpg),radial-gradient(circle at 22% 30%,#a5645a 0 5%,transparent 6%),radial-gradient(circle at 70% 22%,#9a5b51 0 4%,transparent 5%),radial-gradient(circle at 46% 66%,#b0746a 0 6%,transparent 7%),radial-gradient(circle at 78% 74%,#a2635a 0 3.5%,transparent 4.5%),radial-gradient(circle at 30% 80%,#a86b60 0 3%,transparent 4%),linear-gradient(135deg,#d2a48c,#bd8a74);clip-path:inset(0 50% 0 0)}
+.tag{position:absolute;top:12px;background:rgba(31,58,51,.85);color:#fff;font-size:13px;padding:4px 12px;border-radius:99px;pointer-events:none}
+.tag.l{left:12px}
+.tag.r{right:12px}
+.bar{position:absolute;top:0;bottom:0;left:50%;width:3px;background:#fff;transform:translateX(-50%);pointer-events:none}
+.bar i{position:absolute;top:50%;left:50%;width:46px;height:46px;border-radius:50%;background:#fff;color:var(--forest);display:grid;place-items:center;font-style:normal;font-weight:700;transform:translate(-50%,-50%);box-shadow:0 2px 10px rgba(0,0,0,.25)}
+.note{margin-top:10px;font-size:14px;color:var(--mut)}
+h2{font-size:40px;color:var(--forest);margin-bottom:6px}
+.sub{color:var(--mut);margin-bottom:24px}
+.list{list-style:none;border-top:1px solid var(--line)}
+.list li{display:flex;justify-content:space-between;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+.list b{display:block;font-size:18px}
+.list span{color:var(--mut);font-size:15px}
+.list em{font-style:normal;font-weight:700;color:var(--rose);white-space:nowrap;font-size:18px}
+.contact{background:var(--forest);color:#fff}
+.contact h2{color:#fff}
+.contact .sub{color:#b9ccc4}
+.contact p{margin-top:14px;color:#dbe7e1}
+footer{padding:22px 0;font-size:13px;color:var(--mut)}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#" data-k="brand">Aura Skin Care</a>
+<a class="btn sm" data-wa href="#">Book on WhatsApp</a>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<div>
+<h1>Clearer skin starts with a plan.</h1>
+<p class="lead">Book a free skin check. We look at your skin first and suggest only what it needs.</p>
+<a class="btn" data-wa href="#">Book a free skin check</a>
+</div>
+<div>
+<div class="ba" id="ba" tabindex="0" role="slider" aria-label="Before and after comparison" aria-valuemin="0" aria-valuemax="100" aria-valuenow="50">
+<div class="layer after"></div>
+<div class="layer before" id="bf"></div>
+<span class="tag l">Before</span><span class="tag r">After</span>
+<div class="bar" id="bar"><i>‹ ›</i></div>
+</div>
+<p class="note">Drag to compare. Sample images; results vary from person to person.</p>
+</div>
+</div></section>
+
+<section id="treatments"><div class="wrap">
+<h2>Treatments</h2>
+<p class="sub">Every treatment starts with a short skin check.</p>
+<ul class="list">
+<li><div><b>Glow facial</b><span>Deep cleanse, gentle exfoliation and a hydrating mask.</span></div><em>₹999</em></li>
+<li><div><b>Acne clear facial</b><span>For oily, breakout-prone skin. Calms and clears.</span></div><em>₹1,499</em></li>
+<li><div><b>Hydra facial</b><span>Deep hydration for dull, dry skin.</span></div><em>₹1,999</em></li>
+<li><div><b>Pigmentation care</b><span>Works on dark spots and uneven tone over a few sessions.</span></div><em>₹2,499</em></li>
+</ul>
+</div></section>
+
+<section class="contact" id="contact"><div class="wrap">
+<h2>Book your skin check</h2>
+<p class="sub">Message us on WhatsApp or call to pick a time.</p>
+<a class="btn" data-wa href="#">Chat on WhatsApp</a>
+<p>Call: <a id="tel" href="#" data-k="show">+91 XXXXX XXXXX</a></p>
+<p data-k="address">Shop no. 1, Your Street, Your City</p>
+<p data-k="hours">Mon to Sat, 10 am to 7 pm</p>
+</div></section>
+</main>
+
+<footer><div class="wrap">© <span id="y"></span> <span data-k="brand">Aura Skin Care</span>. Results vary from person to person. Photos shown are samples.</div></footer>
+
+<script>
+// ===== YAHAN APNI DETAILS BADLO =====
+const C={
+  brand:"Aura Skin Care",
+  phone:"91XXXXXXXXXX",          // WhatsApp ke liye: 91 aur 10 digit number, bina + ya space ke
+  show:"+91 XXXXX XXXXX",        // page par jo number dikhe
+  address:"Shop no. 1, Your Street, Your City",
+  hours:"Mon to Sat, 10 am to 7 pm"
+};
+// ====================================
+
+document.title=C.brand;
+document.querySelectorAll('[data-k]').forEach(e=>e.textContent=C[e.dataset.k]);
+const msg=encodeURIComponent('Hi, I would like to book a free skin check.');
+document.querySelectorAll('[data-wa]').forEach(e=>e.href='https://wa.me/'+C.phone+'?text='+msg);
+document.getElementById('tel').href='tel:+'+C.phone;
+document.getElementById('y').textContent=new Date().getFullYear();
+
+// Before/after slider
+const ba=document.getElementById('ba'),bf=document.getElementById('bf'),bar=document.getElementById('bar');
+let pos=50,drag=false;
+function show(p){
+  pos=Math.max(0,Math.min(100,p));
+  bf.style.clipPath='inset(0 '+(100-pos)+'% 0 0)';
+  bar.style.left=pos+'%';
+  ba.setAttribute('aria-valuenow',Math.round(pos));
+}
+function at(e){return (e.clientX-ba.getBoundingClientRect().left)/ba.offsetWidth*100;}
+ba.addEventListener('pointerdown',e=>{drag=true;ba.setPointerCapture(e.pointerId);show(at(e));});
+ba.addEventListener('pointermove',e=>{if(drag)show(at(e));});
+['pointerup','pointercancel'].forEach(t=>ba.addEventListener(t,()=>{drag=false;}));
+ba.addEventListener('keydown',e=>{
+  if(e.key==='ArrowLeft')show(pos-5);
+  if(e.key==='ArrowRight')show(pos+5);
+});
+</script>
+</body></html>
